@@ -1,0 +1,129 @@
+OK: com.aura.oobe.samsung.gl
+OK: com.block.juggle
+OK: com.vitastudio.mahjong
+OK: com.shopee.id
+OK: com.ss.android.ugc.trill
+OK: com.rsupport.rs.activity.rsupport.aas2
+OK: com.samsung.ecomm.global.gbr
+OK: com.srin.garut
+OK: com.srin.indramayu
+OK: com.sec.android.app.kidshome
+OK: com.samsung.android.kidsinstaller
+OK: com.samsung.android.app.parentalcare
+OK: com.samsung.android.app.spage
+OK: com.samsung.sree
+OK: com.samsung.android.homemode
+OK: com.samsung.android.voc
+OK: com.samsung.android.game.gamehome
+OK: com.samsung.android.game.gametools
+OK: com.samsung.android.game.gos
+OK: com.samsung.android.rubin.app
+OK: com.sec.android.diagmonagent
+OK: com.samsung.android.stickercenter
+OK: com.google.ar.core
+OK: com.google.android.adservices.api
+OK: com.android.providers.partnerbookmarks
+OK: com.android.bookmarkprovider
+OK: com.android.dreams.basic
+OK: com.android.dreams.phototable
+OK: com.android.egg
+OK: com.samsung.android.app.clipboardedge
+OK: com.samsung.android.app.taskedge
+OK: com.samsung.android.service.peoplestripe
+OK: com.samsung.android.dynamiclock
+OK: com.samsung.storyservice
+OK: com.samsung.android.smartsuggestions
+OK: com.samsung.android.app.routines
+OK: com.samsung.android.appseparation
+OK: com.samsung.android.da.daagent
+OK: com.samsung.petservice
+OK: com.hiya.star
+OK: com.samsung.gpuwatchapp
+OK: com.samsung.android.widget.pictureframe
+OK: com.samsung.android.service.tagservice
+OK: com.samsung.android.bbc.bbcagent
+FAIL: com.samsung.android.themecenter (Failure [DELETE_FAILED_INTERNAL_ERROR] | 
+Exception occurred while executing 'disable-user':
+java.lang.SecurityException: Cannot disable a protected package: com.samsung.android.themecenter
+	at com.android.server.pm.PackageManagerService.-$$Nest$msetEnabledSettings(qb/114623789 eb359edf9f3ddebf755486897e7401780f63a4b691347e7902bb6acfc60586ce:44)
+	at com.android.server.pm.PackageManagerService$IPackageManagerImpl.setApplicationEnabledSetting(qb/114623789 eb359edf9f3ddebf755486897e7401780f63a4b691347e7902bb6acfc60586ce:90)
+	at com.android.server.pm.PackageManagerShellCommand.runSetEnabledSetting(qb/114623789 eb359edf9f3ddebf755486897e7401780f63a4b691347e7902bb6acfc60586ce:108)
+	at com.android.server.pm.PackageManagerShellCommand.onCommand(qb/114623789 eb359edf9f3ddebf755486897e7401780f63a4b691347e7902bb6acfc60586ce:1518)
+	at com.android.modules.utils.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:97)
+	at android.os.ShellCommand.exec(ShellCommand.java:38)
+	at com.android.server.pm.PackageManagerService$IPackageManagerImpl.onShellCommand(qb/114623789 eb359edf9f3ddebf755486897e7401780f63a4b691347e7902bb6acfc60586ce:208)
+	at android.os.Binder.shellCommand(Binder.java:1219)
+	at android.os.Binder.onTransact(Binder.java:987)
+	at android.content.pm.IPackageManager$Stub.onTransact(IPackageManager.java:5243)
+	at com.android.server.pm.PackageManagerService$IPackageManagerImpl.onTransact(qb/114623789 eb359edf9f3ddebf755486897e7401780f63a4b691347e7902bb6acfc60586ce:1)
+	at android.os.Binder.execTransactInternal(Binder.java:1514)
+	at android.os.Binder.execTransact(Binder.java:1454))
+OK: com.samsung.safetyinformation
+OK: com.google.android.feedback
+OK: com.google.android.apps.aiwallpapers
+OK: com.google.android.gms.location.history
+OK: com.google.android.healthconnect.controller
+OK: com.google.android.health.connect.backuprestore
+OK: com.google.audio.hearing.visualization.accessibility.scribe
+OK: com.google.android.apps.accessibility.voiceaccess
+OK: com.sec.android.easyMover
+OK: com.sec.android.easyMover.Agent
+OK: com.samsung.android.smartswitchassistant
+OK: com.samsung.android.galaxycontinuity
+OK: com.samsung.android.mdecservice
+OK: com.samsung.android.mcfds
+OK: com.samsung.android.mcf.autohotspot
+OK: com.samsung.android.hwresourceshare
+OK: com.samsung.android.easysetup
+OK: com.samsung.android.mydevice
+OK: com.samsung.android.app.sharelive
+OK: com.samsung.android.smartmirroring
+OK: com.samsung.android.audiomirroring
+OK: com.samsung.accessory.budsunitemgr
+OK: com.samsung.SMT.lang_ar_ae_m00
+OK: com.samsung.SMT.lang_de_de_f00
+OK: com.samsung.SMT.lang_en_gb_f00
+OK: com.samsung.SMT.lang_es_es_f00
+OK: com.samsung.SMT.lang_es_mx_f00
+OK: com.samsung.SMT.lang_es_us_f00
+OK: com.samsung.SMT.lang_fr_fr_f00
+OK: com.samsung.SMT.lang_hi_in_f00
+OK: com.samsung.SMT.lang_it_it_f00
+OK: com.samsung.SMT.lang_pl_pl_f00
+OK: com.samsung.SMT.lang_pt_br_f00
+OK: com.samsung.SMT.lang_ru_ru_f00
+OK: com.samsung.SMT.lang_th_th_f00
+OK: com.samsung.SMT.lang_vi_vn_f00
+OK: com.microsoft.office.officehubrow
+OK: com.microsoft.office.outlook
+OK: com.microsoft.skydrive
+OK: com.microsoft.appmanager
+OK: com.samsung.android.mdx.kit
+OK: com.netflix.mediaclient
+OK: com.spotify.music
+OK: com.samsung.android.app.notes
+OK: com.samsung.android.calendar
+OK: com.sec.android.app.sbrowser
+OK: com.sec.android.app.shealth
+OK: com.sec.android.app.voicenote
+OK: com.samsung.android.oneconnect
+OK: com.samsung.android.app.find
+OK: com.samsung.android.scloud
+OK: com.sec.android.app.billing
+OK: com.google.android.apps.bard
+OK: com.google.android.apps.youtube.music
+OK: com.google.android.youtube
+OK: com.google.android.videos
+OK: com.google.android.apps.docs
+OK: com.google.android.apps.photos
+OK: com.google.android.apps.tachyon
+OK: com.google.android.apps.maps
+OK: com.google.android.googlequicksearchbox
+OK: com.google.android.apps.messaging
+OK: com.google.android.as
+OK: com.google.android.as.oss
+OK: com.sec.android.app.samsungapps
+OK: com.samsung.android.dialer
+OK: com.samsung.android.networkdiagnostic
+OK: com.samsung.android.forest
+OK: com.google.android.setupwizard
